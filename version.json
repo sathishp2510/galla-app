@@ -1,0 +1,10 @@
+{
+  "versionCode": 11,
+  "versionName": "2.0",
+  "sha256": "26430c98eaf295148e1d5d4afd5d23e300216a6a6f60ba7b34d123181c48d59f",
+  "notes": [
+    "Update now downloads and installs by itself",
+    "The downloaded file is deleted afterwards",
+    "Looks for updates each time you open Galla"
+  ]
+}
